@@ -18,7 +18,10 @@ My body stats at the beginning of this test are:
 * Weight: ~99kg
 * Height: 186cm
 
-The calories have been tracked with the [VR Exercise Tracker](https://vrhealth.institute/) from the VR  a Polar H10 sensor 
+The calories have been tracked with the [VR Exercise Tracker](https://vrhealth.institute/) from the Virtual Reality Health Institute using a Polar H10 sensor. The output of this app has also been cross verified by playing two sessions of the game, one with the VR Exercise Tracker and one with the official Polar Beats app set to "Functional Training" 
+
+But this does not substitute tracking the exercise with a respirometer so the actual numbers have to be taken with a grain of salt.
+
 
 ## Exercise overview
 I am trying to play daily [VRWorkout](https://sidequestvr.com/my-app/413) sessions of 20-30 minutes. Except for the first day where I wanted to see how long a 1000kcal workout would take.
@@ -34,7 +37,7 @@ During the standing part of the session I will run to achieve at least the 2x ru
 
 Most of the time I will play the Freeplay mode at the level "Hard" and have some workout running on the Oculus Quest using the [nullnMusic player](https://sidequestvr.com/app/761/nullnmusic). To achieve maximum results I am setting a BPM of 120+ using the blue drum in the main menu.
 
-## First weeks results
+## First weeks results (May 2nd 2020)
 
 This is not the first week I have been using the game for my exercise but this is the first week I have seriously started with a workout routine.
 
@@ -43,5 +46,10 @@ The first day with 1025 kcal in 55 minutes felt very good at first but the next 
 The exercises of the following days are shorter and I am able to handle them without any side effects for now. 
 At the beginning I had some knee pain in my right knee during the squats, but the workout actually improved that and now it is completely gone.
  
+The total energy burned during first weeks exercise was slightly above 3000 kcal. Here are the daily results:
+
 ![One week workout history](https://github.com/mgschwan/VRWorkout/raw/master/web_assets/one_week_exercises.jpg)
 
+## What's next
+
+I will continue this exercise as best as possible and update this page accordingly. The goal is to reduce the body weight by 8-10 kg.
