@@ -14,9 +14,9 @@ The results should be similar for other people with a similar body composition b
 ## Body stats
 My body stats at the beginning of this test are:
 
-  Body fat: ~24.3% according to my fitbit Aria
-  Weight: ~99kg
-  Height: 186cm
+* Body fat: ~24.3% according to my fitbit Aria
+* Weight: ~99kg
+* Height: 186cm
 
 The calories have been tracked with the [VR Exercise Tracker](https://vrhealth.institute/) from the VR  a Polar H10 sensor 
 
