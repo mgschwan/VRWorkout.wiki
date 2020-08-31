@@ -10,4 +10,4 @@ VRWorkout utilizes VRHealth Insitute app to get the heart rate data into the gam
 
 Once it is connected don't swipe through the switches again as it will immediately forget the connection an re-initiate the pairing
 
-
+![Connections Menu](https://github.com/mgschwan/VRWorkout/raw/master/web_assets/play_screenshots/connections_menu.jpg)
