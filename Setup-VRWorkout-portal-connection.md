@@ -23,7 +23,7 @@ Functions in development:
 * When all 3 switches are active the panel will display a onetime key that has to be entered in the web portal
 
 
-
+![Connections Menu](https://github.com/mgschwan/VRWorkout/raw/master/web_assets/play_screenshots/connections_menu.jpg)
 
 
 
